@@ -1,0 +1,63 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: security-bot
+  labels:
+    app: security-bot
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: security-bot
+  template:
+    metadata:
+      labels:
+        app: security-bot
+    spec:
+      serviceAccountName: security-bot
+      containers:
+      - name: security-bot
+        image: gcr.io/PROJECT_ID/security-bot:latest
+        ports:
+        - containerPort: 8080
+        env:
+        - name: PROJECT_ID
+          value: "PROJECT_ID"
+        - name: REGION
+          value: "us-central1"
+        - name: GOOGLE_APPLICATION_CREDENTIALS
+          value: "/var/secrets/google/key.json"
+        volumeMounts:
+        - name: google-cloud-key
+          mountPath: /var/secrets/google
+        resources:
+          requests:
+            memory: "1Gi"
+            cpu: "500m"
+          limits:
+            memory: "2Gi"
+            cpu: "1000m"
+      volumes:
+      - name: google-cloud-key
+        secret:
+          secretName: security-bot-key
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: security-bot-service
+spec:
+  selector:
+    app: security-bot
+  ports:
+  - port: 80
+    targetPort: 8080
+    protocol: TCP
+  type: LoadBalancer
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: security-bot
+  annotations:
+    iam.gke.io/gcp-service-account: security-bot@PROJECT_ID.iam.gserviceaccount.com

@@ -1,0 +1,16 @@
+google-cloud-aiplatform==1.38.0
+google-cloud-bigquery==3.13.0
+google-cloud-storage==2.10.0
+google-cloud-logging==3.8.0
+google-cloud-monitoring==2.16.0
+google-cloud-secret-manager==2.16.4
+google-cloud-kms==2.19.1
+vertexai==1.38.0
+kubeflow-pipelines==2.0.0
+requests==2.31.0
+python-nmap==0.7.1
+dnspython==2.4.0
+cryptography==41.0.0
+ssl-context==1.0.0
+pandas==2.1.0
+numpy==1.24.0

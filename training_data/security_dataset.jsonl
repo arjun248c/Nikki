@@ -1,0 +1,24 @@
+{"input_text": "scan network 192.168.1.0/24", "output_text": "network_scan"}
+{"input_text": "port scan target server", "output_text": "network_scan"}
+{"input_text": "nmap scan with service detection", "output_text": "network_scan"}
+{"input_text": "discover open ports on host", "output_text": "network_scan"}
+{"input_text": "crack password admin123", "output_text": "password_crack"}
+{"input_text": "brute force login credentials", "output_text": "password_crack"}
+{"input_text": "dictionary attack on password", "output_text": "password_crack"}
+{"input_text": "test password strength", "output_text": "password_crack"}
+{"input_text": "vulnerability scan website", "output_text": "vulnerability_scan"}
+{"input_text": "check for security flaws", "output_text": "vulnerability_scan"}
+{"input_text": "assess SSL certificate", "output_text": "vulnerability_scan"}
+{"input_text": "analyze web application security", "output_text": "vulnerability_scan"}
+{"input_text": "crack hash 5d41402abc4b2a76b9719d911017c592", "output_text": "hash_analysis"}
+{"input_text": "identify hash type MD5", "output_text": "hash_analysis"}
+{"input_text": "decrypt hash value", "output_text": "hash_analysis"}
+{"input_text": "analyze password hash", "output_text": "hash_analysis"}
+{"input_text": "enumerate services on target", "output_text": "service_enumeration"}
+{"input_text": "banner grabbing from server", "output_text": "service_enumeration"}
+{"input_text": "identify running services", "output_text": "service_enumeration"}
+{"input_text": "fingerprint web server", "output_text": "service_enumeration"}
+{"input_text": "how to secure web application", "output_text": "security_consultation"}
+{"input_text": "best practices for network security", "output_text": "security_consultation"}
+{"input_text": "prevent SQL injection attacks", "output_text": "security_consultation"}
+{"input_text": "secure coding guidelines", "output_text": "security_consultation"}
